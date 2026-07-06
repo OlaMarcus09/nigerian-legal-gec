@@ -1,0 +1,27 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Models (the trained .pt file is ~150MB — too large for GitHub)
+models/
+*.pt
+*.pth
+
+# Node modules (if accidentally created)
+node_modules/
+package-lock.json
+package.json
+
+# Data cache (optional — keep the training data but ignore raw PDFs)
+# data/raw_pdfs/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+data/raw_pdfs/

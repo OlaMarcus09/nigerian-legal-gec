@@ -1,0 +1,21 @@
+doc_id,source,doc_type,court,year,topic,file_path,split
+JUD-SC-001,NigeriaLII,Judgment,Supreme Court,2005,Land/Property,data/judgments/supreme_court/dev/SC-38-2005.txt,dev
+JUD-SC-002,NigeriaLII,Judgment,Supreme Court,2014,Criminal,data/judgments/supreme_court/train/SC-56-2014.txt,train
+JUD-SC-003,NigeriaLII,Judgment,Supreme Court,2016,Electoral,data/judgments/supreme_court/train/SC-67-2016.txt,train
+JUD-SC-004,NigeriaLII,Judgment,Supreme Court,2006,Company Law,data/judgments/supreme_court/test/SC-163-2006.txt,test
+JUD-SC-005,NigeriaLII,Judgment,Supreme Court,2012,Contract,data/judgments/supreme_court/train/SC-170-2012.txt,train
+JUD-SC-006,NigeriaLII,Judgment,Supreme Court,2014,Contract,data/judgments/supreme_court/train/SC-207-2014.txt,train
+JUD-SC-007,NigeriaLII,Judgment,Supreme Court,2001,Land/Property,data/judgments/supreme_court/dev/SC-284-2001.txt,dev
+JUD-SC-008,NigeriaLII,Judgment,Supreme Court,2001,Criminal,data/judgments/supreme_court/train/SC-286-2001.txt,train
+JUD-SC-009,NigeriaLII,Judgment,Supreme Court,2003,Contract,data/judgments/supreme_court/train/SC-301-2003.txt,train
+JUD-SC-010,NigeriaLII,Judgment,Supreme Court,2001,Property,data/judgments/supreme_court/train/SC-333-2001.txt,train
+JUD-SC-011,NigeriaLII,Judgment,Supreme Court,2012,Civil/Contract,data/judgments/supreme_court/train/SC-364-2012.txt,train
+JUD-SC-012,NigeriaLII,Judgment,Supreme Court,2014,Criminal,data/judgments/supreme_court/train/SC-594-2014.txt,train
+JUD-SC-013,NigeriaLII,Judgment,Supreme Court,2022,Appellate Procedure,data/judgments/supreme_court/test/SC-650-2022.txt,test
+JUD-SC-014,NigeriaLII,Judgment,Supreme Court,2013,Land/Property,data/judgments/supreme_court/dev/SC-673-2013.txt,dev
+JUD-SC-015,NigeriaLII,Judgment,Supreme Court,2017,Public Procurement,data/judgments/supreme_court/test/SC-725-2017.txt,test
+JUD-SC-016,NigeriaLII,Judgment,Supreme Court,2019,Banking,data/judgments/supreme_court/train/SC-1543-2019.txt,train
+JUD-SC-017,NigeriaLII,Judgment,Supreme Court,2022,Criminal,data/judgments/supreme_court/train/SC-CR-11-2022.txt,train
+JUD-SC-018,NigeriaLII,Judgment,Supreme Court,2022,Criminal,data/judgments/supreme_court/train/SC-CR-286-2022.txt,train
+JUD-SC-019,NigeriaLII,Judgment,Supreme Court,2022,Drug Offence,data/judgments/supreme_court/train/SC-CR-576-2022.txt,train
+JUD-SC-020,NigeriaLII,Judgment,Supreme Court,2023,Mortgage,data/judgments/supreme_court/dev/SC-CV-827-2023.txt,dev
